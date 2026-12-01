@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/*
+ * Palette "marché frais" : fond clair, cartes blanches, vert feuille pour l'action,
+ * vert citron et mandarine pour les badges.
+ */
+@theme inline {
+  --color-paper: #f4f5f0;
+  --color-card: #ffffff;
+  --color-mist: #edf0e8;
+  --color-line: #e2e6dc;
+  --color-ink: #1c2a1e;
+  --color-muted: #6b7668;
+  --color-leaf: #067a46;
+  --color-leaf-dark: #04603a;
+  --color-lime: #8fc31f;
+  --color-lime-soft: #edf6da;
+  --color-tangerine: #e5702a;
+  --color-tangerine-soft: #fdeee3;
+  --color-sun: #fff4cf;
+  --font-sans: var(--font-body);
+  --font-display: var(--font-body);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+input,
+textarea,
+select {
+  font-size: 16px; /* évite le zoom automatique sur iPhone */
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.5rem);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
